@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "omiwheels",
+  "name": "OmiWheels",
+  "kind": "plugin",
+  "version": "0.51.0",
+  "licence": "MIT",
+  "min_app_version": "0.51.0",
+  "summary": "Wheels and tracks to 3D print: rims, tires printed in TPU or cast in a mold, hex hubs, and tank tracks with sprockets, idlers and road wheels.",
+  "category": "generators",
+  "tags": [
+    "rc",
+    "wheels",
+    "tires",
+    "tpu",
+    "tracks",
+    "3d-printing"
+  ],
+  "permissions": [],
+  "files": [
+    {
+      "asset": "omiwheels-0.51.0.zip",
+      "role": "package"
+    }
+  ]
+}
